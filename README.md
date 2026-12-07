@@ -4,7 +4,7 @@
 [![CI](https://github.com/its-me/aur.niri-scratchpad-rs/actions/workflows/ci.yaml/badge.svg)](https://github.com/its-me/aur.niri-scratchpad-rs/actions/workflows/ci.yaml)
 [![Update](https://github.com/its-me/aur.niri-scratchpad-rs/actions/workflows/update.yaml/badge.svg)](https://github.com/its-me/aur.niri-scratchpad-rs/actions/workflows/update.yaml)
 
-Automated [AUR package](https://aur.archlinux.org/packages/niri-scratchpad-rs) for [niri-scratchpad-rs](https://github.com/argosnothing/niri-scratchpad-rs): new upstream versions are picked up daily, built, and published by the [AUR Package Automation Workflow](https://github.com/its-me/aur-workflow).
+Automated [AUR package](https://aur.archlinux.org/packages/niri-scratchpad-rs) for [niri-scratchpad-rs](https://github.com/argosnothing/niri-scratchpad-rs): new upstream versions are picked up daily, built, and published by the [AUR package automation workflow](https://github.com/its-me/aur-workflow).
 
 > Dynamic & Static Scratchpad Management for Niri.
 
